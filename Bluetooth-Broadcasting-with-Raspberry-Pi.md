@@ -47,9 +47,9 @@ Followed by the
 
 
 ## Sources
-https://www.real-world-systems.com/docs/hcitool.1.html
-https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry.html/2017/02/10/bluetooth_advertisin-hGsf
-http://dubsman.gitlab.io/posts/what-the-hell-does-hci-tool-do.html
-https://linux.die.net/man/1/hcitool
-https://hackaday.io/project/10314-raspberry-pi-3-as-an-eddystone-url-beacon
-https://stackoverrun.com/de/q/6055021
+* https://www.real-world-systems.com/docs/hcitool.1.html
+* https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry.html/2017/02/10/bluetooth_advertisin-hGsf
+* http://dubsman.gitlab.io/posts/what-the-hell-does-hci-tool-do.html
+* https://linux.die.net/man/1/hcitool
+* https://hackaday.io/project/10314-raspberry-pi-3-as-an-eddystone-url-beacon
+* https://stackoverrun.com/de/q/6055021
