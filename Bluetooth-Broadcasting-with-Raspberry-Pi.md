@@ -1,0 +1,1 @@
+Bluetooth Broadcasting with Raspberry Pi using hci config
