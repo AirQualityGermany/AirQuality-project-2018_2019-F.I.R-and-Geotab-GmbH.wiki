@@ -34,7 +34,7 @@ OGF = Operation Group Field = Bluetooth Command Group = 0x08
 
 OCF = Operation Command Field = HCI_LE_Set_Advertising_Data = 0x0008
 
-Followed by the 
+Followed by the advertising data.
 
 ## Configuration needed to broadcast 
 * enable bluetooth device
